@@ -21,15 +21,7 @@
 
 工作流标识 `SeargeCheckpointLoader`　·　菜单 `Searge/_deprecated_/Files`
 
-```mermaid
-flowchart LR
-    N["Checkpoint Loader (Searge)"]
-    A["ckpt_name · CHECKPOINT_NAME"] -->|必填| N
-    N -->|输出| Z["MODEL<br/>CLIP<br/>VAE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Checkpoint Loader (Searge) · 接线图](art/node-031.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -44,15 +36,7 @@ flowchart LR
 
 工作流标识 `SeargeLoraLoader`　·　菜单 `Searge/_deprecated_/Files`
 
-```mermaid
-flowchart LR
-    N["Lora Loader (Searge)"]
-    A["model · MODEL<br/>clip · CLIP<br/>lora_name · LORA_NAME<br/>strength_model · FLOAT<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["MODEL<br/>CLIP"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Lora Loader (Searge) · 接线图](art/node-032.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -70,15 +54,7 @@ flowchart LR
 
 工作流标识 `SeargeImageSave`　·　菜单 `Searge/_deprecated_/Files`
 
-```mermaid
-flowchart LR
-    N["Save Image (Searge)"]
-    A["images · IMAGE<br/>filename_prefix · STRING<br/>state · ENABLE_STATE<br/>save_to · SAVE_FOLDER"] -->|必填| N
-    N --> Z["执行终点"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Save Image (Searge) · 接线图](art/node-033.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -95,15 +71,7 @@ flowchart LR
 
 工作流标识 `SeargeUpscaleModelLoader`　·　菜单 `Searge/_deprecated_/Files`
 
-```mermaid
-flowchart LR
-    N["Upscale Model Loader (Searge)"]
-    A["upscaler_name · UPSCALER_NAME"] -->|必填| N
-    N -->|输出| Z["UPSCALE_MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Upscale Model Loader (Searge) · 接线图](art/node-034.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -116,15 +84,7 @@ flowchart LR
 
 工作流标识 `SeargeVAELoader`　·　菜单 `Searge/_deprecated_/Files`
 
-```mermaid
-flowchart LR
-    N["VAE Loader (Searge)"]
-    A["vae_name · VAE_NAME"] -->|必填| N
-    N -->|输出| Z["VAE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![VAE Loader (Searge) · 接线图](art/node-035.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -137,15 +97,7 @@ flowchart LR
 
 工作流标识 `SeargeFloatConstant`　·　菜单 `Searge/_deprecated_/Floats`
 
-```mermaid
-flowchart LR
-    N["Float Constant"]
-    A["value · FLOAT"] -->|必填| N
-    N -->|输出| Z["value · FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Float Constant · 接线图](art/node-036.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -158,15 +110,7 @@ flowchart LR
 
 工作流标识 `SeargeFloatMath`　·　菜单 `Searge/_deprecated_/Floats`
 
-```mermaid
-flowchart LR
-    N["Float Math"]
-    A["op · COMBO<br/>a · FLOAT<br/>b · FLOAT<br/>c · FLOAT"] -->|必填| N
-    N -->|输出| Z["result · FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Float Math · 接线图](art/node-037.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -182,15 +126,7 @@ flowchart LR
 
 工作流标识 `SeargeFloatPair`　·　菜单 `Searge/_deprecated_/Floats`
 
-```mermaid
-flowchart LR
-    N["Float Pair"]
-    A["value1 · FLOAT<br/>value2 · FLOAT"] -->|必填| N
-    N -->|输出| Z["value 1 · FLOAT<br/>value 2 · FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Float Pair · 接线图](art/node-038.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -205,15 +141,7 @@ flowchart LR
 
 工作流标识 `SeargeConditioningMuxer2`　·　菜单 `Searge/_deprecated_/FlowControl`
 
-```mermaid
-flowchart LR
-    N["2-Way Muxer for Conditioning"]
-    A["input0 · CONDITIONING<br/>input1 · CONDITIONING<br/>input_selector · INT"] -->|必填| N
-    N -->|输出| Z["output · CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![2-Way Muxer for Conditioning · 接线图](art/node-039.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -228,15 +156,7 @@ flowchart LR
 
 工作流标识 `SeargeLatentMuxer3`　·　菜单 `Searge/_deprecated_/FlowControl`
 
-```mermaid
-flowchart LR
-    N["3-Way Muxer for Latents"]
-    A["input0 · LATENT<br/>input1 · LATENT<br/>input2 · LATENT<br/>input_selector · INT"] -->|必填| N
-    N -->|输出| Z["output · LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![3-Way Muxer for Latents · 接线图](art/node-040.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

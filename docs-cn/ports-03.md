@@ -21,17 +21,7 @@
 
 工作流标识 `SeargeOperatingMode`　·　菜单 `Searge/UI/Inputs`
 
-```mermaid
-flowchart LR
-    N["Operating Mode v2"]
-    A["workflow_mode · COMBO<br/>prompting_mode · COMBO<br/>batch_size · INT"] -->|必填| N
-    B["data · SRG_DATA_STREAM"] -->|可选| N
-    N -->|输出| Z["data · SRG_DATA_STREAM"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Operating Mode v2 · 接线图](art/node-021.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -47,15 +37,7 @@ flowchart LR
 
 工作流标识 `SeargePromptStyles`　·　菜单 `Searge/UI/Inputs`
 
-```mermaid
-flowchart LR
-    N["Prompt Styles v2"]
-    B["data · SRG_DATA_STREAM"] -->|可选| N
-    N -->|输出| Z["data · SRG_DATA_STREAM"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Prompt Styles v2 · 接线图](art/node-022.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -68,17 +50,7 @@ flowchart LR
 
 工作流标识 `SeargeUpscaleModels`　·　菜单 `Searge/UI/Inputs`
 
-```mermaid
-flowchart LR
-    N["Upscale Models Selector v2"]
-    A["detail_processor · COMBO<br/>high_res_upscaler · COMBO<br/>primary_upscaler · COMBO<br/>secondary_upscaler · COMBO"] -->|必填| N
-    B["data · SRG_DATA_STREAM"] -->|可选| N
-    N -->|输出| Z["data · SRG_DATA_STREAM"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Upscale Models Selector v2 · 接线图](art/node-023.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -95,17 +67,7 @@ flowchart LR
 
 工作流标识 `SeargeControlnetAdapterV2`　·　菜单 `Searge/UI/Prompting`
 
-```mermaid
-flowchart LR
-    N["Controlnet Adapter v2"]
-    A["controlnet_mode · COMBO<br/>controlnet_preprocessor · BOOLEAN<br/>strength · FLOAT<br/>low_threshold · FLOAT<br/>另有 5 项"] -->|必填| N
-    B["data · SRG_DATA_STREAM<br/>source_image · IMAGE"] -->|可选| N
-    N -->|输出| Z["data · SRG_DATA_STREAM<br/>preview · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Controlnet Adapter v2 · 接线图](art/node-024.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -129,15 +91,7 @@ flowchart LR
 
 工作流标识 `SeargeImageAdapterV2`　·　菜单 `Searge/UI/Prompting`
 
-```mermaid
-flowchart LR
-    N["Image Adapter v2"]
-    B["data · SRG_DATA_STREAM<br/>source_image · IMAGE<br/>image_mask · MASK<br/>uploaded_mask · MASK"] -->|可选| N
-    N -->|输出| Z["data · SRG_DATA_STREAM<br/>image_inputs · SRG_DATA_STREAM"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Adapter v2 · 接线图](art/node-025.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -154,15 +108,7 @@ flowchart LR
 
 工作流标识 `SeargePromptAdapterV2`　·　菜单 `Searge/UI/Prompting`
 
-```mermaid
-flowchart LR
-    N["Prompt Adapter v2"]
-    B["data · SRG_DATA_STREAM<br/>main_prompt · SRG_PROMPT_TEXT<br/>secondary_prompt · SRG_PROMPT_TEXT<br/>style_prompt · SRG_PROMPT_TEXT<br/>另有 3 项"] -->|可选| N
-    N -->|输出| Z["data · SRG_DATA_STREAM<br/>prompts · SRG_DATA_STREAM"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Prompt Adapter v2 · 接线图](art/node-026.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -182,15 +128,7 @@ flowchart LR
 
 工作流标识 `SeargeTextInputV2`　·　菜单 `Searge/UI/Prompting`
 
-```mermaid
-flowchart LR
-    N["Text Input v2"]
-    A["prompt · STRING"] -->|必填| N
-    N -->|输出| Z["prompt_text · SRG_PROMPT_TEXT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Text Input v2 · 接线图](art/node-027.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -203,15 +141,7 @@ flowchart LR
 
 工作流标识 `SeargeSDXLBasePromptEncoder`　·　菜单 `Searge/_deprecated_/ClipEncoding`
 
-```mermaid
-flowchart LR
-    N["SDXL Base Prompt Encoder (Searge)"]
-    A["base_clip · CLIP<br/>pos_g · STRING<br/>pos_l · STRING<br/>neg_g · STRING<br/>另有 7 项"] -->|必填| N
-    N -->|输出| Z["base_positive · CONDITIONING<br/>base_negative · CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SDXL Base Prompt Encoder (Searge) · 接线图](art/node-028.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -235,15 +165,7 @@ flowchart LR
 
 工作流标识 `SeargeSDXLPromptEncoder`　·　菜单 `Searge/_deprecated_/ClipEncoding`
 
-```mermaid
-flowchart LR
-    N["SDXL Prompt Encoder (Searge)"]
-    A["base_clip · CLIP<br/>refiner_clip · CLIP<br/>pos_g · STRING<br/>pos_l · STRING<br/>另有 14 项"] -->|必填| N
-    N -->|输出| Z["base_positive · CONDITIONING<br/>base_negative · CONDITIONING<br/>refiner_positive · CONDITIONING<br/>refiner_negative · CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SDXL Prompt Encoder (Searge) · 接线图](art/node-029.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -276,15 +198,7 @@ flowchart LR
 
 工作流标识 `SeargeSDXLRefinerPromptEncoder`　·　菜单 `Searge/_deprecated_/ClipEncoding`
 
-```mermaid
-flowchart LR
-    N["SDXL Refiner Prompt Encoder (Searge)"]
-    A["refiner_clip · CLIP<br/>pos_r · STRING<br/>neg_r · STRING<br/>pos_ascore · FLOAT<br/>另有 3 项"] -->|必填| N
-    N -->|输出| Z["refiner_positive · CONDITIONING<br/>refiner_negative · CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SDXL Refiner Prompt Encoder (Searge) · 接线图](art/node-030.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

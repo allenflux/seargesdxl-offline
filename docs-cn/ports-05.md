@@ -21,15 +21,7 @@
 
 工作流标识 `SeargeConditioningMuxer5`　·　菜单 `Searge/_deprecated_/FlowControl`
 
-```mermaid
-flowchart LR
-    N["5-Way Muxer for Conditioning"]
-    A["input0 · CONDITIONING<br/>input1 · CONDITIONING<br/>input2 · CONDITIONING<br/>input3 · CONDITIONING<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["output · CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![5-Way Muxer for Conditioning · 接线图](art/node-041.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -47,15 +39,7 @@ flowchart LR
 
 工作流标识 `SeargeEnablerInputs`　·　菜单 `Searge/_deprecated_/Inputs`
 
-```mermaid
-flowchart LR
-    N["Enable / Disable"]
-    A["state · COMBO"] -->|必填| N
-    N -->|输出| Z["state · ENABLE_STATE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Enable / Disable · 接线图](art/node-042.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -68,15 +52,7 @@ flowchart LR
 
 工作流标识 `SeargeSamplerInputs`　·　菜单 `Searge/_deprecated_/Inputs`
 
-```mermaid
-flowchart LR
-    N["Sampler Settings"]
-    A["sampler_name · COMBO<br/>scheduler · COMBO"] -->|必填| N
-    N -->|输出| Z["sampler_name · SAMPLER_NAME<br/>scheduler · SCHEDULER_NAME"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Sampler Settings · 接线图](art/node-043.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -91,15 +67,7 @@ flowchart LR
 
 工作流标识 `SeargeSaveFolderInputs`　·　菜单 `Searge/_deprecated_/Inputs`
 
-```mermaid
-flowchart LR
-    N["Save Folder"]
-    A["save_to · COMBO"] -->|必填| N
-    N -->|输出| Z["save_to · SAVE_FOLDER"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Save Folder · 接线图](art/node-044.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -112,15 +80,7 @@ flowchart LR
 
 工作流标识 `SeargeIntegerConstant`　·　菜单 `Searge/_deprecated_/Integers`
 
-```mermaid
-flowchart LR
-    N["Integer Constant"]
-    A["value · INT"] -->|必填| N
-    N -->|输出| Z["value · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Integer Constant · 接线图](art/node-045.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -133,15 +93,7 @@ flowchart LR
 
 工作流标识 `SeargeIntegerMath`　·　菜单 `Searge/_deprecated_/Integers`
 
-```mermaid
-flowchart LR
-    N["Integer Math"]
-    A["op · COMBO<br/>a · INT<br/>b · INT<br/>c · INT"] -->|必填| N
-    N -->|输出| Z["result · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Integer Math · 接线图](art/node-046.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -157,15 +109,7 @@ flowchart LR
 
 工作流标识 `SeargeIntegerPair`　·　菜单 `Searge/_deprecated_/Integers`
 
-```mermaid
-flowchart LR
-    N["Integer Pair"]
-    A["value1 · INT<br/>value2 · INT"] -->|必填| N
-    N -->|输出| Z["value 1 · INT<br/>value 2 · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Integer Pair · 接线图](art/node-047.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -180,15 +124,7 @@ flowchart LR
 
 工作流标识 `SeargeIntegerScaler`　·　菜单 `Searge/_deprecated_/Integers`
 
-```mermaid
-flowchart LR
-    N["Integer Scaler"]
-    A["value · INT<br/>factor · FLOAT<br/>multiple_of · INT"] -->|必填| N
-    N -->|输出| Z["value · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Integer Scaler · 接线图](art/node-048.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -203,15 +139,7 @@ flowchart LR
 
 工作流标识 `SeargePromptCombiner`　·　菜单 `Searge/_deprecated_/Prompting`
 
-```mermaid
-flowchart LR
-    N["Prompt combiner"]
-    A["prompt1 · STRING<br/>separator · STRING<br/>prompt2 · STRING"] -->|必填| N
-    N -->|输出| Z["combined prompt · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Prompt combiner · 接线图](art/node-049.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -226,15 +154,7 @@ flowchart LR
 
 工作流标识 `SeargePromptText`　·　菜单 `Searge/_deprecated_/Prompting`
 
-```mermaid
-flowchart LR
-    N["Prompt text input"]
-    A["prompt · STRING"] -->|必填| N
-    N -->|输出| Z["prompt · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Prompt text input · 接线图](art/node-050.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

@@ -21,17 +21,7 @@
 
 工作流标识 `SeargeConditioningParameters`　·　菜单 `Searge/UI/Inputs`
 
-```mermaid
-flowchart LR
-    N["Conditioning Parameters v2"]
-    A["base_conditioning_scale · FLOAT<br/>refiner_conditioning_scale · FLOAT<br/>target_conditioning_scale · FLOAT<br/>positive_conditioning_scale · FLOAT<br/>另有 5 项"] -->|必填| N
-    B["data · SRG_DATA_STREAM"] -->|可选| N
-    N -->|输出| Z["data · SRG_DATA_STREAM"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Conditioning Parameters v2 · 接线图](art/node-011.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -53,17 +43,7 @@ flowchart LR
 
 工作流标识 `SeargeControlnetModels`　·　菜单 `Searge/UI/Inputs`
 
-```mermaid
-flowchart LR
-    N["Controlnet Models Selector v2"]
-    A["clip_vision · COMBO<br/>canny_checkpoint · COMBO<br/>depth_checkpoint · COMBO<br/>recolor_checkpoint · COMBO<br/>另有 2 项"] -->|必填| N
-    B["data · SRG_DATA_STREAM"] -->|可选| N
-    N -->|输出| Z["data · SRG_DATA_STREAM"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Controlnet Models Selector v2 · 接线图](art/node-012.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -82,15 +62,7 @@ flowchart LR
 
 工作流标识 `SeargeCustomPromptMode`　·　菜单 `Searge/UI/Inputs`
 
-```mermaid
-flowchart LR
-    N["Custom Prompt Mode v2"]
-    B["data · SRG_DATA_STREAM"] -->|可选| N
-    N -->|输出| Z["data · SRG_DATA_STREAM"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Custom Prompt Mode v2 · 接线图](art/node-013.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -103,17 +75,7 @@ flowchart LR
 
 工作流标识 `SeargeFreeU`　·　菜单 `Searge/UI/Inputs`
 
-```mermaid
-flowchart LR
-    N["FreeU v2"]
-    A["freeu_mode · COMBO<br/>b1 · FLOAT<br/>b2 · FLOAT<br/>s1 · FLOAT<br/>另有 2 项"] -->|必填| N
-    B["data · SRG_DATA_STREAM"] -->|可选| N
-    N -->|输出| Z["data · SRG_DATA_STREAM"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![FreeU v2 · 接线图](art/node-014.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -132,17 +94,7 @@ flowchart LR
 
 工作流标识 `SeargeGenerationParameters`　·　菜单 `Searge/UI/Inputs`
 
-```mermaid
-flowchart LR
-    N["Generation Parameters v2"]
-    A["seed · INT<br/>image_size_preset · COMBO<br/>image_width · INT<br/>image_height · INT<br/>另有 6 项"] -->|必填| N
-    B["data · SRG_DATA_STREAM"] -->|可选| N
-    N -->|输出| Z["data · SRG_DATA_STREAM"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Generation Parameters v2 · 接线图](art/node-015.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -165,17 +117,7 @@ flowchart LR
 
 工作流标识 `SeargeHighResolution`　·　菜单 `Searge/UI/Inputs`
 
-```mermaid
-flowchart LR
-    N["High Resolution v2"]
-    A["hires_mode · COMBO<br/>hires_scale · COMBO<br/>hires_denoise · FLOAT<br/>hires_softness · FLOAT<br/>另有 5 项"] -->|必填| N
-    B["data · SRG_DATA_STREAM"] -->|可选| N
-    N -->|输出| Z["data · SRG_DATA_STREAM"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![High Resolution v2 · 接线图](art/node-016.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -197,17 +139,7 @@ flowchart LR
 
 工作流标识 `SeargeImageSaving`　·　菜单 `Searge/UI/Inputs`
 
-```mermaid
-flowchart LR
-    N["Image Saving v2"]
-    A["save_parameters_file · BOOLEAN<br/>save_folder · COMBO<br/>save_generated_image · BOOLEAN<br/>embed_workflow_in_generated · BOOLEAN<br/>另有 7 项"] -->|必填| N
-    B["data · SRG_DATA_STREAM"] -->|可选| N
-    N -->|输出| Z["data · SRG_DATA_STREAM"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image Saving v2 · 接线图](art/node-017.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -231,17 +163,7 @@ flowchart LR
 
 工作流标识 `SeargeImage2ImageAndInpainting`　·　菜单 `Searge/UI/Inputs`
 
-```mermaid
-flowchart LR
-    N["Image to Image and Inpainting v2"]
-    A["denoise · FLOAT<br/>inpaint_mask_blur · INT<br/>inpaint_mask_mode · COMBO"] -->|必填| N
-    B["data · SRG_DATA_STREAM"] -->|可选| N
-    N -->|输出| Z["data · SRG_DATA_STREAM"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image to Image and Inpainting v2 · 接线图](art/node-018.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -257,17 +179,7 @@ flowchart LR
 
 工作流标识 `SeargeLoras`　·　菜单 `Searge/UI/Inputs`
 
-```mermaid
-flowchart LR
-    N["Lora Selector v2"]
-    A["lora_1 · COMBO<br/>lora_1_strength · FLOAT<br/>lora_2 · COMBO<br/>lora_2_strength · FLOAT<br/>另有 6 项"] -->|必填| N
-    B["data · SRG_DATA_STREAM"] -->|可选| N
-    N -->|输出| Z["data · SRG_DATA_STREAM"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Lora Selector v2 · 接线图](art/node-019.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -290,17 +202,7 @@ flowchart LR
 
 工作流标识 `SeargeModelSelector`　·　菜单 `Searge/UI/Inputs`
 
-```mermaid
-flowchart LR
-    N["Model Selector v2"]
-    A["base_checkpoint · COMBO<br/>refiner_checkpoint · COMBO<br/>vae_checkpoint · COMBO"] -->|必填| N
-    B["data · SRG_DATA_STREAM"] -->|可选| N
-    N -->|输出| Z["data · SRG_DATA_STREAM"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Model Selector v2 · 接线图](art/node-020.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

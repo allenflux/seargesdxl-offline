@@ -21,17 +21,7 @@
 
 工作流标识 `SeargeSDXLImage2ImageSampler`　·　菜单 `Searge/_deprecated_/Sampling`
 
-```mermaid
-flowchart LR
-    N["Image2Image Sampler v1 (Searge)"]
-    A["base_model · MODEL<br/>base_positive · CONDITIONING<br/>base_negative · CONDITIONING<br/>refiner_model · MODEL<br/>另有 11 项"] -->|必填| N
-    B["upscale_model · UPSCALE_MODEL<br/>scaled_width · INT<br/>scaled_height · INT<br/>noise_offset · INT<br/>另有 2 项"] -->|可选| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image2Image Sampler v1 (Searge) · 接线图](art/node-051.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -64,17 +54,7 @@ flowchart LR
 
 工作流标识 `SeargeSDXLImage2ImageSampler2`　·　菜单 `Searge/_deprecated_/Sampling`
 
-```mermaid
-flowchart LR
-    N["Image2Image Sampler v2 (Searge)"]
-    A["base_model · MODEL<br/>base_positive · CONDITIONING<br/>base_negative · CONDITIONING<br/>refiner_model · MODEL<br/>另有 11 项"] -->|必填| N
-    B["upscale_model · UPSCALE_MODEL<br/>scaled_width · INT<br/>scaled_height · INT<br/>noise_offset · INT<br/>另有 2 项"] -->|可选| N
-    N -->|输出| Z["IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Image2Image Sampler v2 (Searge) · 接线图](art/node-052.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -107,15 +87,7 @@ flowchart LR
 
 工作流标识 `SeargeSDXLSampler`　·　菜单 `Searge/_deprecated_/Sampling`
 
-```mermaid
-flowchart LR
-    N["SDXL Sampler v1 (Searge)"]
-    A["base_model · MODEL<br/>base_positive · CONDITIONING<br/>base_negative · CONDITIONING<br/>refiner_model · MODEL<br/>另有 10 项"] -->|必填| N
-    N -->|输出| Z["LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SDXL Sampler v1 (Searge) · 接线图](art/node-053.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -141,17 +113,7 @@ flowchart LR
 
 工作流标识 `SeargeSDXLSampler2`　·　菜单 `Searge/_deprecated_/Sampling`
 
-```mermaid
-flowchart LR
-    N["SDXL Sampler v2 (Searge)"]
-    A["base_model · MODEL<br/>base_positive · CONDITIONING<br/>base_negative · CONDITIONING<br/>refiner_model · MODEL<br/>另有 10 项"] -->|必填| N
-    B["refiner_prep_steps · INT<br/>noise_offset · INT<br/>refiner_strength · FLOAT"] -->|可选| N
-    N -->|输出| Z["LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SDXL Sampler v2 (Searge) · 接线图](art/node-054.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -180,17 +142,7 @@ flowchart LR
 
 工作流标识 `SeargeSDXLSamplerV3`　·　菜单 `Searge/_deprecated_/Sampling`
 
-```mermaid
-flowchart LR
-    N["SDXL Sampler v3 (Searge)"]
-    A["base_model · MODEL<br/>base_positive · CONDITIONING<br/>base_negative · CONDITIONING<br/>refiner_model · MODEL<br/>另有 10 项"] -->|必填| N
-    B["refiner_prep_steps · INT"] -->|可选| N
-    N -->|输出| Z["LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SDXL Sampler v3 (Searge) · 接线图](art/node-055.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -217,15 +169,7 @@ flowchart LR
 
 工作流标识 `SeargeParameterProcessor`　·　菜单 `Searge/_deprecated_/UI`
 
-```mermaid
-flowchart LR
-    N["Parameter Processor"]
-    A["inputs · PARAMETER_INPUTS"] -->|必填| N
-    N -->|输出| Z["parameters · PARAMETERS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Parameter Processor · 接线图](art/node-056.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -238,15 +182,7 @@ flowchart LR
 
 工作流标识 `SeargeStylePreprocessor`　·　菜单 `Searge/_deprecated_/UI`
 
-```mermaid
-flowchart LR
-    N["Style Preprocessor (wip)"]
-    A["inputs · PARAMETER_INPUTS<br/>active_style_name · STRING<br/>style_definitions · STRING"] -->|必填| N
-    N -->|输出| Z["inputs · PARAMETER_INPUTS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Style Preprocessor (wip) · 接线图](art/node-057.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -261,15 +197,7 @@ flowchart LR
 
 工作流标识 `SeargeGenerated1`　·　菜单 `Searge/_deprecated_/UI/Generated`
 
-```mermaid
-flowchart LR
-    N["Flow Control Parameters"]
-    A["parameters · PARAMETERS"] -->|必填| N
-    N -->|输出| Z["parameters · PARAMETERS<br/>operation_selector · INT<br/>prompt_style_selector · INT<br/>prompt_style_group · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Flow Control Parameters · 接线图](art/node-058.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -285,17 +213,7 @@ flowchart LR
 
 工作流标识 `SeargeInput3`　·　菜单 `Searge/_deprecated_/UI/Inputs`
 
-```mermaid
-flowchart LR
-    N["Advanced Parameters"]
-    A["base_ratio · FLOAT<br/>refiner_strength · FLOAT<br/>refiner_intensity · COMBO<br/>precondition_steps · INT<br/>另有 3 项"] -->|必填| N
-    B["inputs · PARAMETER_INPUTS<br/>denoise · FLOAT"] -->|可选| N
-    N -->|输出| Z["inputs · PARAMETER_INPUTS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Advanced Parameters · 接线图](art/node-059.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -316,17 +234,7 @@ flowchart LR
 
 工作流标识 `SeargeInput2`　·　菜单 `Searge/_deprecated_/UI/Inputs`
 
-```mermaid
-flowchart LR
-    N["Generation Parameters"]
-    A["seed · INT<br/>image_width · INT<br/>image_height · INT<br/>steps · INT<br/>另有 5 项"] -->|必填| N
-    B["inputs · PARAMETER_INPUTS"] -->|可选| N
-    N -->|输出| Z["inputs · PARAMETER_INPUTS"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Generation Parameters · 接线图](art/node-060.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

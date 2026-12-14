@@ -21,17 +21,7 @@
 
 工作流标识 `SeargeDebugPrinter`　·　菜单 `Searge/Debug`
 
-```mermaid
-flowchart LR
-    N["Debug Printer"]
-    A["enabled · BOOLEAN"] -->|必填| N
-    B["data · SRG_DATA_STREAM<br/>prefix · STRING"] -->|可选| N
-    N -->|输出| Z["data · SRG_DATA_STREAM"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Debug Printer · 接线图](art/node-001.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -48,17 +38,7 @@ flowchart LR
 
 工作流标识 `SeargePipelineStart`　·　菜单 `Searge/Magic`
 
-```mermaid
-flowchart LR
-    N["Magic Box Pipeline Start"]
-    A["wf_version · COMBO"] -->|必填| N
-    B["data · SRG_DATA_STREAM<br/>additional_data · SRG_DATA_STREAM"] -->|可选| N
-    N -->|输出| Z["data · SRG_DATA_STREAM"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Magic Box Pipeline Start · 接线图](art/node-002.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -75,15 +55,7 @@ flowchart LR
 
 工作流标识 `SeargePipelineTerminator`　·　菜单 `Searge/Magic`
 
-```mermaid
-flowchart LR
-    N["Magic Box Pipeline Terminator"]
-    B["data · SRG_DATA_STREAM"] -->|可选| N
-    N --> Z["执行终点"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Magic Box Pipeline Terminator · 接线图](art/node-003.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -97,17 +69,7 @@ flowchart LR
 
 工作流标识 `SeargeMagicBox`　·　菜单 `Searge/Magic`
 
-```mermaid
-flowchart LR
-    N["Searge s Magic Box for SDXL"]
-    A["stage · COMBO<br/>input_from · COMBO<br/>output_to · COMBO"] -->|必填| N
-    B["data · SRG_DATA_STREAM<br/>custom_input · SRG_STAGE_INPUT"] -->|可选| N
-    N -->|输出| Z["data · SRG_DATA_STREAM<br/>custom_output · SRG_STAGE_OUTPUT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Searge's Magic Box for SDXL · 接线图](art/node-004.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -125,15 +87,7 @@ flowchart LR
 
 工作流标识 `SeargeCustomAfterUpscaling`　·　菜单 `Searge/Magic/Custom Stages`
 
-```mermaid
-flowchart LR
-    N["After Upscaling"]
-    A["custom_output · SRG_STAGE_OUTPUT"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![After Upscaling · 接线图](art/node-005.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -146,15 +100,7 @@ flowchart LR
 
 工作流标识 `SeargeCustomAfterVaeDecode`　·　菜单 `Searge/Magic/Custom Stages`
 
-```mermaid
-flowchart LR
-    N["After VAE Decode"]
-    A["custom_output · SRG_STAGE_OUTPUT"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![After VAE Decode · 接线图](art/node-006.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -167,17 +113,7 @@ flowchart LR
 
 工作流标识 `SeargePreviewImage`　·　菜单 `Searge/UI`
 
-```mermaid
-flowchart LR
-    N["SeargePreviewImage"]
-    A["enabled · BOOLEAN"] -->|必填| N
-    B["images · IMAGE"] -->|可选| N
-    N -->|输出| Z["images · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![SeargePreviewImage · 接线图](art/node-007.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -193,13 +129,7 @@ flowchart LR
 
 工作流标识 `SeargeSeparator`　·　菜单 `Searge/UI`
 
-```mermaid
-flowchart LR
-    N["Separator"]
-    N --> Z["无数据输出端口"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Separator · 接线图](art/node-008.svg)
 
 <a name="node-9"></a>
 
@@ -207,17 +137,7 @@ flowchart LR
 
 工作流标识 `SeargeAdvancedParameters`　·　菜单 `Searge/UI/Inputs`
 
-```mermaid
-flowchart LR
-    N["Advanced Parameters v2"]
-    A["dynamic_cfg_method · COMBO<br/>dynamic_cfg_factor · FLOAT<br/>refiner_detail_boost · FLOAT<br/>contrast_factor · FLOAT<br/>另有 2 项"] -->|必填| N
-    B["data · SRG_DATA_STREAM"] -->|可选| N
-    N -->|输出| Z["data · SRG_DATA_STREAM"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Advanced Parameters v2 · 接线图](art/node-009.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -236,15 +156,7 @@ flowchart LR
 
 工作流标识 `SeargeConditionMixing`　·　菜单 `Searge/UI/Inputs`
 
-```mermaid
-flowchart LR
-    N["Condition Mixing v2"]
-    B["data · SRG_DATA_STREAM"] -->|可选| N
-    N -->|输出| Z["data · SRG_DATA_STREAM"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Condition Mixing v2 · 接线图](art/node-010.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
